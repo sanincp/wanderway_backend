@@ -6,7 +6,7 @@ service cloud.firestore {
       allow get: if true;
       allow list: if false;
       allow create, update: if request.auth != null
-        && request.auth.uid == "REPLACE_WITH_ADMIN_USER_UID"
+        && request.auth.uid == "q6X0LNjUQ3Yko6r88IQQTcIVekt2"
         && request.resource.data.keys().hasAll(["services", "destinations", "updatedAt"])
         && request.resource.data.keys().hasOnly(["services", "destinations", "updatedAt"])
         && request.resource.data.services is list
