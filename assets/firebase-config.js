@@ -2,7 +2,7 @@
   Add the Web app settings from Firebase Console > Project settings > Your apps.
   These browser settings are identifiers, not admin passwords or service-account keys.
 */
-export const adminUid = "REPLACE_WITH_ADMIN_USER_UID";
+export const adminUid = "q6X0LNjUQ3Yko6r88IQQTcIVekt2";
 
 export const firebaseConfig = {
   apiKey: "AIzaSyBtJdPq0NYyeFheKh5i9-SD-xm7_Wl-xXw",

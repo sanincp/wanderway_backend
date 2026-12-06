@@ -210,8 +210,18 @@ document.getElementById("loginForm").addEventListener("submit", async (event) =>
   try {
     await signInWithEmailAndPassword(auth, email, password);
     message(loginMessage, "");
-  } catch {
-    message(loginMessage, "That email and password did not work. Check them and try again.", true);
+  } catch (error) {
+    const authErrors = {
+      "auth/invalid-credential": "Email or password is not recognized by this Firebase project.",
+      "auth/wrong-password": "The password does not match this Firebase account.",
+      "auth/user-not-found": "This email has no admin account in this Firebase project. Add it under Authentication > Users.",
+      "auth/invalid-email": "Enter the email address used for the Firebase admin account.",
+      "auth/operation-not-allowed": "Email and password sign-in is disabled. Enable it in Firebase Authentication sign-in providers.",
+      "auth/unauthorized-domain": "This website domain is not allowed by Firebase. Add sanincp.github.io under Authentication > Settings > Authorized domains.",
+      "auth/too-many-requests": "Firebase temporarily blocked sign-in attempts. Wait a few minutes and try again.",
+      "auth/network-request-failed": "Could not reach Firebase. Check your connection and try again."
+    };
+    message(loginMessage, authErrors[error?.code] || `Sign-in failed (${error?.code || "unknown error"}). Check the Firebase Authentication setup.`, true);
   }
 });
 
@@ -227,7 +237,7 @@ if (!firebaseConfigured) {
     }
     if (!configuredAdminUid || configuredAdminUid.startsWith("REPLACE_") || user.uid !== configuredAdminUid) {
       togglePanels(false);
-      message(loginMessage, "This account is not the authorized website administrator.", true);
+      message(loginMessage, configuredAdminUid.startsWith("REPLACE_") ? "Firebase sign-in succeeded, but this site is missing the admin UID. Add the account UID to assets/firebase-config.js and firestore.rules." : "Firebase sign-in succeeded, but this account UID is not the one authorized for this site. Check assets/firebase-config.js and firestore.rules.", true);
       await signOut(auth);
       return;
     }
