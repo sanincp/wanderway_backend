@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wanderway Admin</title>
+  <link rel="shortcut icon" href="assets/favicon-optimized.png" type="image/png">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/mobile-fixes.css">
+  <link rel="stylesheet" href="assets/admin.css">
+  <script type="module" src="assets/admin.js"></script>
+</head>
+<body class="admin-body">
+  <main class="admin-shell">
+    <header class="admin-header">
+      <a href="index.html" class="admin-brand"><img src="assets/logo-1.webp" alt="Wanderway"></a>
+      <span>Content Manager</span>
+    </header>
+    <section id="loginPanel" class="admin-panel admin-login">
+      <h1>Sign in to manage the website</h1>
+      <p>Use the email and password provided by Wanderway.</p>
+      <div id="loginSetupNotice" class="admin-notice" hidden></div>
+      <form id="loginForm">
+        <label>Email address<input id="loginEmail" type="email" autocomplete="username" required></label>
+        <label>Password<input id="loginPassword" type="password" autocomplete="current-password" required></label>
+        <button class="btn btn-primary" type="submit">Sign in</button>
+        <p id="loginMessage" class="admin-message" role="status"></p>
+      </form>
+    </section>
+    <section id="dashboardPanel" class="admin-panel" hidden>
+      <div class="admin-title-row">
+        <div><h1>Manage your website</h1><p>Add or update the services and destinations visitors see.</p></div>
+        <button id="logoutButton" class="admin-button secondary" type="button">Sign out</button>
+      </div>
+      <div id="setupNotice" class="admin-notice" hidden></div>
+      <div class="admin-tabs" role="tablist">
+        <button type="button" class="admin-tab active" data-kind="services">Services</button>
+        <button type="button" class="admin-tab" data-kind="destinations">Destinations</button>
+      </div>
+      <div id="dashboardMessage" class="admin-message" role="status"></div>
+      <div class="admin-title-row list-heading">
+        <h2 id="listTitle">Services</h2>
+        <button id="addButton" class="btn btn-primary" type="button">Add service</button>
+      </div>
+      <form id="contentForm" class="admin-editor" hidden></form>
+      <div id="entryList" class="admin-entry-list"></div>
+    </section>
+  </main>
+</body>
+</html>

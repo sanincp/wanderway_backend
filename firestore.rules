@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /siteContent/public {
+      // Published content is readable by visitors; only the one admin UID can change it.
+      allow get: if true;
+      allow list: if false;
+      allow create, update: if request.auth != null
+        && request.auth.uid == "REPLACE_WITH_ADMIN_USER_UID"
+        && request.resource.data.keys().hasAll(["services", "destinations", "updatedAt"])
+        && request.resource.data.keys().hasOnly(["services", "destinations", "updatedAt"])
+        && request.resource.data.services is list
+        && request.resource.data.destinations is list;
+      allow delete: if false;
+    }
+  }
+}

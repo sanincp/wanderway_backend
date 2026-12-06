@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Wanderway Tours & Travels LLP">
+
+    <!-- Title & Favicon -->
+    <title>Coming Soon | Wanderway Tours & Travels LLP</title>
+    <link rel="shortcut icon" href="assets/favicon-optimized.png" type="image/png">
+  <script type="module" crossorigin src="assets/script.js"></script>
+  <link rel="stylesheet" crossorigin href="assets/style.css">
+  <link rel="stylesheet" href="assets/mobile-fixes.css">
+</head>
+
+<body>
+
+    <!-- ====== Right Side Offcanvas ====== -->
+    <div class="offcanvas offcanvas-end right-side-tourly-offcanvas shadow-lg" tabindex="-1" id="sideMenuOffcanvas">
+        <!-- Offcanvas Header -->
+        <div class="offcanvas-header">
+            <div>
+                <img src="data:image/png;base64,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" alt="" decoding="async">
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <!-- Offcanvas Body -->
+        <div class="offcanvas-body">
+            <div class="container-fluid">
+                <div class="d-flex flex-column gap-5 mb-5">
+                    <!-- Single Item -->
+                    <div class="about-card-sm d-flex align-items-center gap-3">
+                        <div class="icon">
+                            <i class="ti ti-shield-half"></i>
+                        </div>
+                        <div>
+                            <h4>Safety First Always</h4>
+                            <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                        </div>
+                    </div>
+
+                    <!-- Single Item -->
+                    <div class="about-card-sm d-flex align-items-center gap-3">
+                        <div class="icon">
+                            <i class="ti ti-world-star"></i>
+                        </div>
+                        <div>
+                            <h4>Experience the World</h4>
+                            <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                        </div>
+                    </div>
+
+                    <!-- Single Item -->
+                    <div class="about-card-sm d-flex align-items-center gap-3">
+                        <div class="icon">
+                            <i class="ti ti-capture"></i>
+                        </div>
+                        <div>
+                            <h4>Excellence in Service</h4>
+                            <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                        </div>
+                    </div>
+
+                    <!-- Single Item -->
+                    <div class="about-card-sm d-flex align-items-center gap-3">
+                        <div class="icon">
+                            <i class="ti ti-user"></i>
+                        </div>
+                        <div>
+                            <h4>Friendly Guider</h4>
+                            <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                        </div>
+                    </div>
+
+                    <a href="about-us.html" class="btn btn-primary">Book Now <i class="icon-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== Search Form Overlay ====== -->
+    <div class="search-bg-overlay" id="searchOverlay"></div>
+
+    <!-- ====== Search Form Popup ====== -->
+    <div class="search-form-popup">
+        <h2 class="mb-5 display-6 fw-bold text-white">How can I help you, Today?</h2>
+        <button type="button" class="close-btn" id="searchClose" aria-label="Close">
+            <i class="ti ti-x"></i>
+        </button>
+        <form class="search-form">
+            <input type="search" class="form-control" placeholder="Search...">
+            <button type="submit" class="btn btn-primary d-none"><i class="ti ti-search"></i></button>
+        </form>
+    </div>
+
+    <!-- ====== Header Area ====== -->
+    <header class="header-area style-three">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-xl">
+                <!-- Navbar Brand -->
+                <a class="navbar-brand" href="index.html">
+                    <img src="data:image/png;base64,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" alt="" decoding="async">
+                </a>
+
+                <!-- Navbar Toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#touriaNav"
+                    aria-controls="touriaNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="ti ti-menu-deep"></i>
+                </button>
+
+                <!-- Navbar Nav -->
+                <div class="collapse justify-content-xl-end navbar-collapse" id="touriaNav">
+                    <ul class="navbar-nav align-items-xl-center navbar-nav-scroll">
+                        <li class="tourly-dd">
+                            <a href="#">Home <i class="ti ti-chevron-down"></i></a>
+                            <ul class="tourly-dd-menu tourly-megamenu row g-0">
+                                <li class="tourly-dd-item col-12 col-xl-6">
+                                    <ul>
+                                        <li><a href="index.html">Tour Booking</a></li>
+                                        <li><a href="index-2.html">Air Booking</a></li>
+                                        <li><a href="index-3.html">Hotel Booking</a></li>
+                                        <li><a href="index-4.html">Family Tour</a></li>
+                                        <li><a href="index-5.html">Couple Package</a></li>
+                                        <li><a href="index-6.html">Student Travel</a></li>
+                                        <li><a href="index-7.html">Group Tour</a></li>
+                                        <li><a href="index-8.html">Air Ticket Booking</a></li>
+                                        <li><a href="index-9.html">Education Tour</a></li>
+                                    </ul>
+                                </li>
+                                <li class="tourly-dd-item col-12 col-xl-6">
+                                    <ul>
+                                        <li><a href="index-10.html">Cruise Trip</a></li>
+                                        <li><a href="index-11.html">Holiday Package</a></li>
+                                        <li><a href="index-12.html">Luxury Lifestyle</a></li>
+                                        <li><a href="index-13.html">City Travel</a></li>
+                                        <li><a href="index-14.html">Adventure Tour</a></li>
+                                        <li><a href="index-15.html">Beach Holiday</a></li>
+                                        <li><a href="index-16.html">Eco Tour</a></li>
+                                        <li><a href="index-17.html">Yacht Tour</a></li>
+                                        <li><a href="#">Coming Soon</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="tourly-dd">
+  <a href="#">Destinations <i class="ti ti-chevron-down"></i></a>
+  <ul class="tourly-dd-menu">
+    <li><a href="destination.html?place=bangkok">Thailand, Bangkok</a></li>
+    <li><a href="destination.html?place=paris">Paris, France</a></li>
+    <li><a href="destination.html?place=tokyo">Tokyo, Japan</a></li>
+    <li><a href="destination.html?place=azerbaijan">Azerbaijan</a></li>
+  </ul>
+</li>
+                        <li class="tourly-dd">
+                            <a href="#">Pages <i class="ti ti-chevron-down"></i></a>
+                            <ul class="tourly-dd-menu tourly-megamenu megamenu-lg row g-0">
+                                <li class="tourly-dd-item col-12 col-xl-4">
+                                    <ul>
+                                        <li><a href="about-us.html">About Us 1</a></li>
+                                        <li><a href="about-us-two.html">About Us 2</a></li>
+                                        <li><a href="about-us-three.html">About Us 3</a></li>
+                                        <li><a href="tour-list.html">Tour List 1</a></li>
+                                        <li><a href="tour-list-two.html">Tour List 2</a></li>
+                                        <li><a href="tour-list-three.html">Tour List 3</a></li>
+                                        <li><a href="tour-details.html">Tour Details 1</a></li>
+                                        <li><a href="tour-details-two.html">Tour Details 2</a></li>
+                                        <li><a href="hotel-list.html">Hotel List</a></li>
+                                        <li><a href="hotel-details.html">Hotel Details</a></li>
+                                        <li><a href="guider.html">Guider 1</a></li>
+                                    </ul>
+                                </li>
+                                <li class="tourly-dd-item col-12 col-xl-4">
+                                    <ul>
+                                        <li><a href="guider-two.html">Guider 2</a></li>
+                                        <li><a href="guider-details.html">Guider Details</a></li>
+                                        <li><a href="gallery.html">Gallery 1</a></li>
+                                        <li><a href="gallery-two.html">Gallery 2</a></li>
+                                        <li><a href="login.html">Login</a></li>
+                                        <li><a href="register.html">Register</a></li>
+                                        <li><a href="coming-soon.html">Coming Soon</a></li>
+                                        <li><a href="maintenance.html">Maintenance</a></li>
+                                        <li><a href="faqs.html">FAQs</a></li>
+                                        <li><a href="404.html">404</a></li>
+                                        <li><a href="405.html">405</a></li>
+                                    </ul>
+                                </li>
+                                <li class="tourly-dd-item col-12 col-xl-4">
+                                    <ul>
+                                        <li><a href="pricing-plan.html">Pricing Plan</a></li>
+                                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                                        <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                                        <li><a href="shop.html">Shop</a></li>
+                                        <li><a href="shop-details.html">Shop Details</a></li>
+                                        <li><a href="wishlist.html">Wishlist</a></li>
+                                        <li><a href="cart.html">Cart</a></li>
+                                        <li><a href="checkout.html">Checkout</a></li>
+                                        <li><a href="testimonial.html">Testimonial 1</a></li>
+                                        <li><a href="testimonial-two.html">Testimonial 2</a></li>
+                                        <li><a href="testimonial-three.html">Testimonial 3</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="tourly-dd">
+                            <a href="#">Blog <i class="ti ti-chevron-down"></i></a>
+                            <ul class="tourly-dd-menu">
+                                <li><a href="blog-list.html">Blog List</a></li>
+                                <li><a href="blog-grid.html">Blog Grid</a></li>
+                                <li><a href="blog-left-sidebar.html">Blog Left Sidebar</a></li>
+                                <li><a href="blog-right-sidebar.html">Blog Right Sidebar</a></li>
+                                <li><a href="blog-details.html">Blog Details</a></li>
+                                <li><a href="blog-details-two.html">Blog Details Two</a></li>
+                            </ul>
+                        </li>
+                        <li class="tourly-dd">
+                            <a href="#">Contact <i class="ti ti-chevron-down"></i></a>
+                            <ul class="tourly-dd-menu">
+                                <li><a href="contact.html">Contact 1</a></li>
+                                <li><a href="contact-two.html">Contact 2</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <!-- Header Navigation -->
+                    <div class="header-navigation d-flex flex-wrap align-items-center gap-3 mt-4 mt-xl-0">
+                        <!-- Search Button -->
+                        <div class="header-search-btn" id="searchButton">
+                            <button class="btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"
+                                    fill="none">
+                                    <path
+                                        d="M12.0774 12.0987L14.6441 14.6654M13.8333 7.58203C13.8333 9.23963 13.1748 10.8293 12.0027 12.0014C10.8306 13.1736 9.24085 13.832 7.58325 13.832C5.92565 13.832 4.33594 13.1736 3.16383 12.0014C1.99173 10.8293 1.33325 9.23963 1.33325 7.58203C1.33325 5.92443 1.99173 4.33472 3.16383 3.16261C4.33594 1.99051 5.92565 1.33203 7.58325 1.33203C9.24085 1.33203 10.8306 1.99051 12.0027 3.16261C13.1748 4.33472 13.8333 5.92443 13.8333 7.58203Z"
+                                        stroke="#161920" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+
+                        <!-- Offcanvas Icon -->
+                        <div class="offcanvas-icon" data-bs-toggle="offcanvas" data-bs-target="#sideMenuOffcanvas"
+                            aria-controls="sideMenuOffcanvas">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="18" viewBox="0 0 26 18"
+                                fill="none">
+                                <path
+                                    d="M19.5 1.28571C19.5 0.575658 18.9179 0 18.2 0H1.3C0.582056 0 0 0.575658 0 1.28571C0 1.99577 0.582056 2.57143 1.3 2.57143H18.2C18.9179 2.57143 19.5 1.99572 19.5 1.28571ZM1.3 7.71428H24.7C25.4179 7.71428 26 8.28999 26 9C26 9.71006 25.4179 10.2857 24.7 10.2857H1.3C0.582056 10.2857 0 9.71006 0 9C0 8.28999 0.582056 7.71428 1.3 7.71428ZM1.3 15.4286H13C13.7179 15.4286 14.3 16.0042 14.3 16.7143C14.3 17.4243 13.7179 18 13 18H1.3C0.582056 18 0 17.4243 0 16.7143C0 16.0042 0.582056 15.4286 1.3 15.4286Z"
+                                    fill="#161920" />
+                            </svg>
+                        </div>
+
+                        <!-- Get A Quote -->
+                        <a class="btn btn-primary" href="https://wa.me/919947540340">Get a Quote <i class="icon-arrow-right"></i></a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ====== Smooth Wrapper ====== -->
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- ====== Breadcrumb Section ====== -->
+            <div class="breadcrumb-section bg-img jarallax"
+                style="background-image: url('assets/97-4pYTyMSj.jpg');">
+                <div class="container">
+                    <!-- Breadcrumb Content -->
+                    <div class="breadcrumb-content">
+                        <div class="divider"></div>
+                        <h1>Coming Soon</h1>
+                        <ul class="list-unstyled">
+                            <li><a href="index.html">Home</a></li>
+                            <li>Coming Soon</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="divider"></div>
+            </div>
+
+            <!-- ====== Login Section ====== -->
+            <div class="login-section">
+                <!-- Divider -->
+                <div class="divider"></div>
+
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-sm-9 col-md-8">
+                            <div class="section-heading text-center">
+                                <h2 class="mb-4">Coming Soon</h2>
+                                <p class="mb-5">Comeback again when we're live! Thank you for understanding and
+                                    patience!</p>
+                                <!-- Countdown -->
+                                <div class="coming-soon-clock" id="comingSoonClock" data-target="2026-12-31T23:59:59">
+                                    <div class="coming-soon-item">
+                                        <div class="days"></div>
+                                        <p>Days</p>
+                                    </div>
+                                    <div class="line"></div>
+                                    <div class="coming-soon-item">
+                                        <div class="hours"></div>
+                                        <p>Hours</p>
+                                    </div>
+                                    <div class="line"></div>
+                                    <div class="coming-soon-item">
+                                        <div class="minutes"></div>
+                                        <p>Minutes</p>
+                                    </div>
+                                    <div class="line"></div>
+                                    <div class="coming-soon-item">
+                                        <div class="seconds"></div>
+                                        <p>Seconds</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="divider"></div>
+            </div>
+
+            <!-- ====== Footer Section ====== -->
+            <footer class="footer-wrapper footer-five jarallax"
+            style="background-image: url('assets/96-CnpFBau5.jpg');">
+            <!-- Divider -->
+            <div class="divider"></div>
+
+            <div class="container">
+               <div class="row g-5">
+                  <!-- Footer Card -->
+                  <div class="col-12 col-sm-6 col-xl-4">
+                     <div class="footer-card pe-lg-5">
+                        <a href="#" class="footer-logo mb-4">
+                           <img src="assets/white_logo.webp" alt="Footer Logo" decoding="async" loading="lazy">
+                        </a>
+                        <p style="font-size: 16px;" class="mb-4 text-white">Wanderway Tours & Travels helps make every journey easier with thoughtfully planned holidays, reliable bookings, and personalized travel support.</p>
+                        <!-- Social Nav -->
+                        <div class="social-nav">
+                           <a href="https://www.facebook.com/share/p/1CUGpUJz66/">
+                              <i class="ti ti-brand-facebook"></i>
+                           </a>
+                           <a href="https://wa.me/919947540340">
+                              <i class="ti ti-brand-whatsapp"></i>
+                           </a>
+                           <a href="tel:+919947540340">
+                              <i class="ti ti-phone"></i>
+                           </a>
+                           <a href="https://www.instagram.com/wanderway_vvm?utm_source=ig_web_button_share_sheet&cplk=ZDNlZDc0MzIxNw==">
+                              <i class="ti ti-brand-instagram"></i>
+                           </a>
+                        </div>
+                     </div>
+                  </div>
+
+                  <!-- Footer Card -->
+                  <div class="col-12 col-sm-6 col-xl">
+                     <div class="footer-card">
+                        <div class="mb-5 h5 card-title text-white">Quick Links</div>
+
+                        <!-- Footer Nav -->
+                        <ul class="footer-nav">
+                           <li><a href="index.html">Home</a></li>
+                           <li><a href="about-us.html">About Us</a></li>
+                           <li><a href="services.html">Services</a></li>
+                           <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                     </div>
+                  </div>
+
+                  <!-- Footer Card -->
+                  <div class="col-12 col-sm-6 col-xl">
+                     <div class="footer-card">
+                        <div class="mb-5 h5 card-title text-white">Destinations</div>
+
+                        <!-- Footer Nav -->
+                        <ul class="footer-nav">
+                           <li><a href="destination.html?place=bangkok">Thailand, Bangkok</a></li>
+                           <li><a href="destination.html?place=paris">Paris, France</a></li>
+                           <li><a href="destination.html?place=tokyo">Tokyo, Japan</a></li>
+                           <li><a href="destination.html?place=azerbaijan">Azerbaijan</a></li>
+                        </ul>
+                     </div>
+                  </div>
+
+                  <!-- Footer Card -->
+                  <div class="col-12 col-sm-6 col-xl-3">
+                     <div class="footer-card">
+                        <div class="mb-5 h5 card-title text-white">Contact Us</div>
+
+                        <div class="d-flex flex-column gap-4">
+                           <!-- Contact Card -->
+                           <div class="footer-contact-card">
+                              <div class="icon">
+                                 <i class="ti ti-map-pin"></i>
+                              </div>
+                              <p class="mb-0 text-white">Calicut Road, Valluvambram, Malappuram, 673642</p>
+                           </div>
+
+                           <!-- Contact Card -->
+                           <div class="footer-contact-card">
+                              <div class="icon">
+                                 <i class="ti ti-mail"></i>
+                              </div>
+                              <p class="mb-0 text-white">wanderwayllp@gmail.com</p>
+                           </div>
+
+                           <!-- Contact Card -->
+                           <div class="footer-contact-card">
+                              <div class="icon">
+                                 <i class="ti ti-phone"></i>
+                              </div>
+                              <p class="mb-0 text-white">+91 9947540340<br>+91 8111824002</p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="divider"></div>
+
+            <!-- Copyright -->
+            <div class="copyright-wrapper border-top">
+               <div class="container">
+                  <div class="row align-items-center">
+                     <!-- Copyright -->
+                     <div class="col-12 col-md-12">
+                        <p class="mb-3 mb-md-0 copyright">Copyright © <span id="year"></span> <a href="#"> Wanderway Tours & Travels LLP</a>
+                           All rights reserved. Made with ❤ by <a href="https://www.instagram.com/saninn.cp/#"> Indexo Tech</a></p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </footer>
+
+        </div>
+    </div>
+
+    <!-- ====== Scroll To Top ====== -->
+    <button id="scrollTopButton" class="tourly-scrolltop scrolltop-hide">
+        <i class="icon-arrow-up"></i>
+    </button>
+
+    <!-- ====== Main JS ====== -->
+</body>
+
+
+<!-- Mirrored from tourly-sigma.vercel.app/coming-soon.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 25 Oct 2026 06:27:49 GMT -->
+</html>
+
+
+
+

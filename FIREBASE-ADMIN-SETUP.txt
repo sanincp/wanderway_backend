@@ -1,0 +1,25 @@
+Wanderway admin setup
+=====================
+
+The project now includes a private admin page at /admin.html. It supports adding, editing, and removing service and destination entries. Public content is stored in one Firestore document. Visitors can read it; a single configured admin account can change it.
+
+One-time Firebase setup
+----------------------
+
+1. Create a Firebase project on the no-cost Spark plan. Do not enable billing for this setup.
+2. Add a Web app in Firebase Project settings and copy its apiKey, authDomain, projectId, and appId into assets/firebase-config.js. These are web app identifiers; never put a service-account key in website files.
+3. In Authentication, enable Email/Password and create the one administrator account for the client. Do not add a sign-up form or enable public registration.
+4. In Firestore, create a database. Copy the UID of that administrator account.
+5. Replace REPLACE_WITH_ADMIN_USER_UID with the UID in both assets/firebase-config.js and firestore.rules. Publish firestore.rules in Firebase Console > Firestore > Rules.
+6. In Authentication > Settings > Authorized domains, add the deployed Netlify domain and the site's custom domain. Add localhost for local preview.
+7. Deploy the changed project. The client opens /admin.html and signs in with the email and password created in step 3.
+
+Image fields accept an existing site image path or an image URL. Direct image upload is not enabled because Firebase Storage now requires a billing-enabled project, even when storage usage may fit a no-cost allowance. Firestore/Auth can stay on Spark quotas; requests can stop temporarily if a free quota is exceeded, and no free service can promise uninterrupted availability.
+
+Security
+--------
+
+- Firestore rules deny edits unless the signed-in account UID matches the one administrator UID.
+- Public sign-ups are not part of the admin page; create the account manually in Firebase.
+- Do not share the administrator password in source files or commit it.
+- The web API configuration is visible by design. Firestore rules, not a hidden browser key, protect edits.
