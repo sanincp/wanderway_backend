@@ -23,3 +23,15 @@ Security
 - Public sign-ups are not part of the admin page; create the account manually in Firebase.
 - Do not share the administrator password in source files or commit it.
 - The web API configuration is visible by design. Firestore rules, not a hidden browser key, protect edits.
+
+Image uploads
+-------------
+The admin editor has image pickers for service images, up to three main destination images, and up to two supporting images. It accepts JPG, PNG, and WebP files up to 8 MB each. Uploads are authenticated with the configured Firebase admin account, signed by a Netlify function, and stored in Cloudinary. The Cloudinary API secret stays in Netlify and is never added to website files.
+
+To activate uploads:
+1. Create a Cloudinary account. Its Free plan currently requires no credit card and includes 25 monthly credits for storage, transformations, and bandwidth.
+2. Deploy this copied project folder as a Netlify site. The included netlify.toml publishes the site and its signing function. Use that Netlify URL for the admin page; GitHub Pages cannot run the signing function.
+3. In the Netlify site's environment variable settings, add CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET, FIREBASE_API_KEY, and WANDERWAY_ADMIN_UID. Copy the Cloudinary values from its dashboard, the Firebase API key from assets/firebase-config.js, and the UID from that same file.
+4. Add the new Netlify domain to Firebase Authentication > Settings > Authorized domains, then redeploy the Netlify site.
+
+This upload route does not use Firebase Storage or require changing the Firebase project from Spark. Free plans have usage limits; uploads or site functions may stop when a plan's allowance is exhausted.

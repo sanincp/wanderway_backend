@@ -38,3 +38,9 @@
 .admin-notice{margin:18px 0;padding:14px 16px;border-radius:10px;background:#fff6dd;color:#674b00;overflow-wrap:anywhere}
 @media(max-width:640px){.admin-body{padding:12px}.admin-brand img{width:150px}.admin-title-row{align-items:flex-start}.admin-form-grid{grid-template-columns:1fr}.admin-form-grid .full{grid-column:auto}.admin-entry{align-items:flex-start;flex-direction:column}.admin-actions{width:100%}.admin-actions button{flex:1}}
 .admin-editor[hidden], #dashboardPanel[hidden], #loginSetupNotice[hidden], #setupNotice[hidden] { display: none !important; }
+.admin-image-upload{display:grid;gap:10px;padding:16px;border:1px dashed #c9cde0;border-radius:12px;background:#fff}
+.admin-image-upload-note,.admin-image-upload-status{margin:0;color:#5e6470;font-size:.95rem}
+.admin-image-upload input[type=file]{width:100%;padding:10px;border:1px solid #d7dbea;border-radius:8px;background:#fff}
+.admin-image-upload button:disabled{opacity:.55;cursor:not-allowed}
+.admin-image-preview{display:flex;flex-wrap:wrap;gap:10px}
+.admin-image-preview img{width:110px;height:80px;object-fit:cover;border-radius:8px}

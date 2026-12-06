@@ -1,5 +1,6 @@
 import { firebaseConfigured, app, db, configuredAdminUid } from "./firebase-client.js";
 import { getSiteContent, saveSiteContent } from "./content-store.js";
+import { createImageUploadControl } from "./image-upload.js";
 import {
   getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut
 } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
@@ -68,7 +69,8 @@ function showEditor(kind, item = null) {
   if (kind === "services") {
     add("title", "Service name", item?.title, { required: true });
     add("description", "Short description", item?.description, { multiline: true, required: true, full: true });
-    add("image", "Image link or existing site image path", item?.image, { required: true, placeholder: "Example: assets/img/service-img/flight-booking.jpg" });
+    add("image", "Service image URL", item?.image, { required: true, placeholder: "Upload an image below or paste an image URL" });
+    grid.append(createImageUploadControl("image", "Choose service image", 1));
     add("imageAlt", "Short image description", item?.imageAlt, { required: true });
   } else {
     const hero = item?.images?.hero || [];
@@ -79,9 +81,11 @@ function showEditor(kind, item = null) {
     add("overview2", "Description, paragraph 2", item?.overview?.[1], { multiline: true, required: true, full: true });
     add("featureHeading", "Highlights heading", item?.featureHeading, { required: true });
     add("features", "Highlights (one per line)", (item?.features || []).join("\n"), { multiline: true, required: true, full: true });
-    add("heroImages", "Main image links (up to 3, one per line)", hero.map((image) => image.src).join("\n"), { multiline: true, full: true });
+    add("heroImages", "Main image URLs (up to 3, one per line)", hero.map((image) => image.src).join("\n"), { multiline: true, full: true });
+    grid.append(createImageUploadControl("heroImages", "Choose main images", 3));
     add("heroAlts", "Main image descriptions (same order, one per line)", hero.map((image) => image.alt).join("\n"), { multiline: true, full: true });
-    add("supportImages", "Additional image links (up to 2, one per line)", supporting.map((image) => image.src).join("\n"), { multiline: true, full: true });
+    add("supportImages", "Additional image URLs (up to 2, one per line)", supporting.map((image) => image.src).join("\n"), { multiline: true, full: true });
+    grid.append(createImageUploadControl("supportImages", "Choose supporting images", 2));
     add("supportAlts", "Additional image descriptions (same order, one per line)", supporting.map((image) => image.alt).join("\n"), { multiline: true, full: true });
   }
 
